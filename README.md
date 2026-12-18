@@ -1,75 +1,28 @@
-<!-- Intro with typing animation -->
-<h1 align="center">Hi 👋, I'm Ehsanul Hoque</h1>
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00FFCC&width=650&lines=Full-Stack+Developer+%7C+Cybersecurity+Enthusiast;Building+Secure+and+Scalable+Systems;AI+%2B+Real-World+Applications;Always+Learning+%7C+Always+Building;Turning+Ideas+Into+Reality" />
-</h3>
-
-<!-- Profile GIF -->
+<h1 align="center">Hi, I'm Ehsanul Hoque 👋</h1>
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400px"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FFCC&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;AI+%2B+Cybersecurity;Building+tech+for+real+problems" />
 </p>
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=ihsansajid001-hub&label=Profile%20Views&color=00ffcc&style=flat-square" />
+Computer Science student at Albukhary International University (AIU), Malaysia. I build full-stack web apps and AI tools for real community problems, with a growing focus on cybersecurity.
+
+### 🔭 Currently working on
+- **[MakmalMaya](https://makmalmaya-virtual-lab.vercel.app)**: a browser-based 3D virtual science lab for Malaysian secondary school practicals. Team United's entry for **YTAC 2027**
+- **CyberPilot AI**: an AI-powered cybersecurity decision support system for SMEs (final-year project)
+
+### 🚀 Featured projects
+- **[First Language AI](https://github.com/ihsansajid001-hub/First_Language_AI)**: a multilingual AI system built for the IIEC 2026 Global Innovation Platform
+- **[TEMAN](https://github.com/ihsansajid001-hub/Teman)**: an AI voice and avatar companion for ADHD support in English and Malay, built at the **ATOX × TAMAPUSC Malaysia AI Hackathon 2026**
+- **[Health Tracker](https://github.com/ihsansajid001-hub/Health_Tracker)**: a TypeScript health tracking app
+
+### 🛠️ Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,java,flutter,dart,mysql,supabase,git,linux,figma" />
 </p>
 
----
+### 📜 Research & certifications
+- Co-author, *[paper title]*: an ethical gamified cybersecurity training framework
+- Co-author, *[paper title]*: AI literacy and youth social entrepreneurial intention
+- [Certificate name], Coursera / [issuer]
 
-### 🚀 About Me  
-- 💻 **Full-Stack Developer** focused on building real-world applications  
-- 🔐 Exploring **Cybersecurity & Secure System Design**  
-- 🌍 Founder & Leader working on **social impact initiatives**  
-- 🧠 Interested in **AI, Data & Intelligent Systems**  
-- 🎯 Participated in **2 International Hackathons**  
-- 🚀 Built **First Language AI** – multilingual AI system (IIEC 2026)  
-- ⚡ Fun fact: *"What is it that you truly desire?"*  
-
----
-
-### 🌐 Connect with Me  
-<p align="center">
-  <a href="https://linkedin.com/in/ehsanulhoque01"><img src="https://skillicons.dev/icons?i=linkedin" height="40"/></a>
-</p>
-
----
-
-### 🛠️ Languages & Tools  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mysql,supabase,git,figma,framer,linux,bash&perline=7" />
-</p>
-
----
-
-### 🏆 Achievements & Hackathons  
-- 🌍 **International Hackathon Participant** (2+ events)  
-- 🚀 Built AI solution for **IIEC 2026 Global Innovation Platform**  
-- 🏅 **2nd Place – National Camp (Regiment Commander)**  
-- 🎬 **15+ International Short Film Awards**  
-- 🌱 Leadership in **environmental & community initiatives**  
-
----
-
-### 📊 GitHub Stats & Activity  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ihsansajid001-hub&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ihsansajid001-hub&theme=tokyonight" height="150"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ihsansajid001-hub&layout=compact&theme=tokyonight" height="150"/>
-</p>
-
----
-
-### 🏅 GitHub Trophies  
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ihsansajid001-hub&theme=matrix&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-### ✨ Fun Animated Quote  
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+### 📫 Reach me
+[Portfolio](https://www.ehsanulhoque.me) · [LinkedIn](https://linkedin.com/in/ehsanulhoque01) · your.email@example.com
