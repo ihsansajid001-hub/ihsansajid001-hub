@@ -5,10 +5,28 @@
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" hspace="24" />
 
-Full-stack developer building web apps and AI tools for real community problems, with a growing focus on cybersecurity.
+I build full-stack web apps and AI tools for real community problems, with a growing focus on cybersecurity.
 
 ### 🔭 Currently working on
 - **[MakmalMaya](https://makmalmaya-virtual-lab.vercel.app)**: a browser-based 3D virtual science lab for Malaysian secondary school practicals. Team United's entry for **YTAC 2027**
 - **CyberPilot AI**: an AI-powered cybersecurity decision support system for SMEs (final-year project)
 
 <br clear="right"/>
+
+### 🚀 Featured projects
+- **[First Language AI](https://github.com/ihsansajid001-hub/First_Language_AI)**: a multilingual AI system built for the IIEC 2026 Global Innovation Platform
+- **[TEMAN](https://github.com/ihsansajid001-hub/Teman)**: an AI voice and avatar companion for ADHD support in English and Malay, built at the **ATOX × TAMAPUSC Malaysia AI Hackathon 2026**
+- **[Health Tracker](https://github.com/ihsansajid001-hub/Health_Tracker)**: a TypeScript health tracking app
+
+### 🛠️ Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,java,flutter,dart,mysql,supabase,git,linux,figma" />
+</p>
+
+### 📜 Research & certifications
+- Co-author, *[paper title]*: an ethical gamified cybersecurity training framework
+- Co-author, *[paper title]*: AI literacy and youth social entrepreneurial intention
+- [Certificate name], Coursera / [issuer]
+
+### 📫 Reach me
+[Portfolio](https://www.ehsanulhoque.me) · [LinkedIn](https://linkedin.com/in/ehsanulhoque01)
