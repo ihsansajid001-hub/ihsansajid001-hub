@@ -23,10 +23,5 @@ I build full-stack web apps and AI tools for real community problems, with a gro
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,express,java,flutter,dart,mysql,supabase,git,linux,figma" />
 </p>
 
-### 📜 Research & certifications
-- Co-author, *[paper title]*: an ethical gamified cybersecurity training framework
-- Co-author, *[paper title]*: AI literacy and youth social entrepreneurial intention
-- [Certificate name], Coursera / [issuer]
-
 ### 📫 Reach me
 [Portfolio](https://www.ehsanulhoque.me) · [LinkedIn](https://linkedin.com/in/ehsanulhoque01)
